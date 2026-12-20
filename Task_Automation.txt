@@ -1,0 +1,7 @@
+URL: https://www.geeksforgeeks.org/machine-learning/introduction-machine-learning/
+Title: Introduction to Machine Learning - GeeksforGeeks
+
+2. Handling Large Amounts of Data
+ML can analyze large datasets to identify patterns, detect anomalies and generate predictions.
+Examples:
+
